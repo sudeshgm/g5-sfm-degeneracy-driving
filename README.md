@@ -1,2 +1,3 @@
+# G5: SfM degeneracy on driving logs
 
-**Status: KILLED** — see [FAILURE_REPORT.md](FAILURE_REPORT.md).
+**Status: killed.** The pose-log model cannot predict COLMAP failure. See [FAILURE_REPORT.md](FAILURE_REPORT.md).
